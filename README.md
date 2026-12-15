@@ -73,6 +73,7 @@ npm run watch
 
 ## 🛠 Команды
 
+```bash
 npm run optimize   # разовая оптимизация src/ → img/
 npm run watch      # следит за src/ и оптимизирует на лету
 npm run build      # то же, что optimize (для CI)
